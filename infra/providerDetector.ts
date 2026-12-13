@@ -41,4 +41,9 @@ export const providersList = {
     isAvailable: process.env.MAILGUN_API_KEY !== undefined,
     optional: true,
   },
+  sequenzy: {
+    name: "Sequenzy",
+    isAvailable: Boolean(process.env.SEQUENZY_API_KEY),
+    optional: true,
+  },
 }
